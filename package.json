@@ -13,7 +13,7 @@
   "dependencies": {
     "@ai-sdk/google": "^2.0.44",
     "@ai-sdk/openai": "^2.0.74",
-    "@aws-sdk/client-s3": "^3.940.0",
+    "@aws-sdk/client-s3": "^3.995.0",
     "@libsql/client": "^0.8.1",
     "@prisma/adapter-libsql": "^7.0.1",
     "@prisma/client": "^6.19.0",
